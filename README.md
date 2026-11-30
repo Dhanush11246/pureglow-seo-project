@@ -1,12 +1,84 @@
-# PureGlow Naturals — SEO practice project
-Open index.html in a browser. For a local server run `python -m http.server 8000` in this folder and visit localhost:8000.
+# PureGlow Naturals – SEO & Digital Marketing Project
 
-Implemented: descriptive directory URLs, unique page titles and meta descriptions, H1/H2/H3 hierarchy, internal links, mobile-responsive CSS, no external scripts or images, robots.txt.
+## Project Overview
+PureGlow Naturals is a fictional skincare brand created to gain practical experience in digital marketing, keyword research, SEO and website optimization.
 
-Practice tasks:
-1. Enter the proposed keywords in Ubersuggest and record actual search volume and competition in keyword-plan.csv. These are proposed keywords, not verified research.
-2. Run Chrome Lighthouse on the local website and save results. No measured speed improvement is claimed. To compare, create a baseline and test under identical conditions.
-3. Publish the site using GitHub Pages or another static host. Add a sitemap with the actual public URLs and canonical tags if appropriate. Verify the public property in Google Search Console using an available verification method, submit sitemap, and inspect URLs. Indexing and performance data are not guaranteed and may take time.
-4. Review impressions, clicks, CTR and average position when real data becomes available.
+## Project Objectives
+- Understand customer search behaviour.
+- Conduct keyword research and data analysis.
+- Implement on-page and technical SEO.
+- Understand website crawling and indexing.
+- Evaluate website performance.
 
-Interview integrity: this is a newly built practice implementation, not proof that the 2025 resume project was completed. Explain which tasks you personally perform and when. Do not claim measured rankings or speed improvements without evidence.
+## Tools Used
+- Google Trends
+- Google Sheets
+- HTML and CSS
+- GitHub Pages
+- Google Search Console
+- Google PageSpeed Insights
+
+## Project Implementation
+
+### 1. Keyword Research
+Conducted keyword research using Google Trends to identify relevant skincare search terms.
+
+### 2. Data Analysis
+Analyzed keyword search interest using Google Sheets and created comparison charts.
+
+### 3. Website Development
+Developed a three-page website consisting of:
+- Homepage
+- Gentle Face Cleanser
+- Daily Skincare Routine
+
+### 4. On-Page SEO
+- Keyword mapping
+- Title tag optimization
+- Meta descriptions
+- Heading optimization
+- Internal linking
+- Content optimization
+
+### 5. Technical SEO
+- Mobile-responsive website
+- HTTPS-enabled hosting
+- XML sitemap creation
+- Google Search Console verification
+- URL inspection and indexing requests
+
+### 6. Website Deployment
+Published the website using GitHub Pages.
+
+### 7. Performance Analysis
+
+| Metric | Mobile | Desktop |
+|---|---|---|
+| Performance | 100/100 | 100/100 |
+| Accessibility | 100/100 | 100/100 |
+| Best Practices | 100/100 | 100/100 |
+| SEO | 100/100 | 100/100 |
+
+Source: Google PageSpeed Insights homepage tests, November 29, 2026.
+
+## Key Findings
+- Face cleanser recorded the highest average relative search interest among the compared keywords.
+- The homepage achieved 100/100 in all four PageSpeed Insights categories.
+- Google Search Console live testing confirmed sitemap URL accessibility.
+- Sitemap processing and webpage indexing are pending.
+
+## Key Learnings
+- Search Engine Optimization
+- Keyword research and analysis
+- Data-driven decision-making
+- Website optimization
+- Google digital marketing tools
+- Website crawling and indexing
+
+## Live Website
+https://dhanush11246.github.io/pureglow-seo-project/
+
+## Conclusion
+This project provided hands-on experience in implementing SEO strategies and understanding how digital marketing tools support website visibility and performance.
+
+This is an educational practice project, not a commercial skincare business.
